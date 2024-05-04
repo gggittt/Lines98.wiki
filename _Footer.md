@@ -1,1 +1,1 @@
-sample footer
+[back ](https://github.com/gggittt/Lines98/wiki)  sample footer
